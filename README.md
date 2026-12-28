@@ -1,0 +1,2 @@
+# legal
+LuckyPear privacy policies
